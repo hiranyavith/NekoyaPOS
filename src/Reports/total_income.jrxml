@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.3.final using JasperReports Library version 6.21.3-4a3078d20785ebe464f18037d738d12fc98c13cf  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="total_income" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="b8727bf7-1568-4d37-a824-faa57285ff14">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="MyDatabaseConnection"/>
+	<parameter name="START_DATE" class="java.sql.Date"/>
+	<parameter name="END_DATE" class="java.sql.Date"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT *
+FROM  `order`
+WHERE (order_date_time >= $P{START_DATE} OR $P{START_DATE} IS NULL)
+  AND (order_date_time <= $P{END_DATE} OR $P{END_DATE} IS NULL)]]>
+	</queryString>
+	<field name="order_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="order_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="order_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="order_date_time" class="java.time.LocalDateTime">
+		<property name="com.jaspersoft.studio.field.name" value="order_date_time"/>
+		<property name="com.jaspersoft.studio.field.label" value="order_date_time"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="customer_mobile" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="customer_mobile"/>
+		<property name="com.jaspersoft.studio.field.label" value="customer_mobile"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="type" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="type"/>
+		<property name="com.jaspersoft.studio.field.label" value="type"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="subtotal" class="java.lang.Double">
+		<property name="com.jaspersoft.studio.field.name" value="subtotal"/>
+		<property name="com.jaspersoft.studio.field.label" value="subtotal"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="svc" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="svc"/>
+		<property name="com.jaspersoft.studio.field.label" value="svc"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="total" class="java.lang.Double">
+		<property name="com.jaspersoft.studio.field.name" value="total"/>
+		<property name="com.jaspersoft.studio.field.label" value="total"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="cash_amount" class="java.lang.Double">
+		<property name="com.jaspersoft.studio.field.name" value="cash_amount"/>
+		<property name="com.jaspersoft.studio.field.label" value="cash_amount"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="balance" class="java.lang.Double">
+		<property name="com.jaspersoft.studio.field.name" value="balance"/>
+		<property name="com.jaspersoft.studio.field.label" value="balance"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="table_no" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="table_no"/>
+		<property name="com.jaspersoft.studio.field.label" value="table_no"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="payment_method_id" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="payment_method_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="payment_method_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<field name="order_by" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="order_by"/>
+		<property name="com.jaspersoft.studio.field.label" value="order_by"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="order"/>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="81" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="255" height="25" uuid="1a63fad4-bd70-4234-8599-c4405148a1bb">
+					<property name="local_mesure_unitheight" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font size="19" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nekoya Family Restaurant]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="25" width="205" height="15" uuid="289ba5b9-35e0-44fe-a972-e1f66c52047f"/>
+				<text><![CDATA[Happy eating]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="40" width="205" height="15" uuid="01f8ed03-88b7-41fe-adc0-ed2d465b771c"/>
+				<text><![CDATA[Bambalapitiya-Colombo, hotel Street, 223/3]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="55" width="205" height="15" uuid="9ff10a9f-0078-410d-a6d5-77a1c36e6bb5"/>
+				<text><![CDATA[Phone number, web address, ecc.]]></text>
+			</staticText>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="465" y="10" width="105" height="20" uuid="62a5ba9f-2264-465d-b239-54e1aa91494b"/>
+				<textFieldExpression><![CDATA[$F{order_date_time}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="415" y="10" width="50" height="20" uuid="66c1c390-3276-4cb8-b6c5-2043fd3618f8"/>
+				<box rightPadding="4"/>
+				<textElement textAlignment="Right"/>
+				<text><![CDATA[Date:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="415" y="30" width="50" height="20" uuid="c21e5958-38cf-4864-b281-86b117ce262d"/>
+				<box rightPadding="4"/>
+				<textElement textAlignment="Right"/>
+				<text><![CDATA[Invoice #]]></text>
+			</staticText>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="465" y="30" width="84" height="20" uuid="dab64360-5c2b-45db-98ee-73f103d6279f"/>
+				<textFieldExpression><![CDATA[$F{order_id}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="0" y="80" width="556" height="1" uuid="c1c55558-52a3-4499-9a44-5a39af126983">
+					<property name="local_mesure_unitheight" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+			</line>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="48" splitType="Stretch">
+			<staticText>
+				<reportElement x="20" y="5" width="101" height="31" uuid="f9363877-d2d7-4611-b552-45eb031b92e8"/>
+				<textElement>
+					<font size="18" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID Number]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="170" y="4" width="60" height="31" uuid="bacb9381-96d1-472f-9e65-43e7ef77fc4f"/>
+				<textElement>
+					<font size="18" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Date]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="280" y="4" width="121" height="31" uuid="bd105ef1-4855-43f5-b834-717a8a49e16c"/>
+				<textElement>
+					<font size="18" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Description]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="455" y="4" width="100" height="31" uuid="0b9438a2-7fbc-4cc9-ac5b-26fbae1d8cd6"/>
+				<textElement>
+					<font size="18" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Amount]]></text>
+			</staticText>
+			<line>
+				<reportElement x="16" y="35" width="543" height="1" uuid="a903c2f7-5da0-4eab-9593-c311f7203737"/>
+				<graphicElement>
+					<pen lineWidth="2.0"/>
+				</graphicElement>
+			</line>
+		</band>
+	</pageHeader>
+	<detail>
+		<band height="36">
+			<textField>
+				<reportElement x="20" y="10" width="81" height="20" uuid="156f6496-afc4-43ca-b24e-d307c706039b"/>
+				<textElement textAlignment="Center">
+					<font size="13" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{order_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="140" y="10" width="130" height="20" uuid="620ffcb4-9525-4ace-b80e-699d29a8400b"/>
+				<textElement textAlignment="Center">
+					<font size="13" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{order_date_time}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="270" y="10" width="140" height="20" uuid="3a22d393-423f-4d64-8ab6-fdec48ee7464"/>
+				<textElement textAlignment="Center">
+					<font size="13" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{customer_mobile}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="441" y="8" width="114" height="20" uuid="5a48896a-a6d5-4f6a-bcee-9b98874a84e6"/>
+				<textElement textAlignment="Center">
+					<font size="13" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{subtotal}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="92" splitType="Stretch">
+			<staticText>
+				<reportElement x="191" y="25" width="200" height="42" uuid="9ae8bb52-a5c6-442a-a47a-71e3dfef5a0f"/>
+				<textElement textAlignment="Center">
+					<font size="26" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Thank You!]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+	<summary>
+		<band height="630" splitType="Stretch"/>
+	</summary>
+</jasperReport>

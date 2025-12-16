@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.5.final using JasperReports Library version 6.20.5-3efcf2e67f959db3888d79f73dde2dbd7acb4f8e  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="user_details" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="1d5ae7c9-9a16-45e9-ab2c-00d10e1ec8ca">
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="COLUMN_0" class="java.lang.String"/>
+	<field name="COLUMN_1" class="java.lang.String"/>
+	<field name="COLUMN_2" class="java.lang.String"/>
+	<field name="COLUMN_3" class="java.lang.String"/>
+	<field name="COLUMN_4" class="java.lang.String"/>
+	<field name="COLUMN_5" class="java.lang.String"/>
+	<field name="COLUMN_6" class="java.lang.String"/>
+	<field name="COLUMN_7" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="80" splitType="Stretch">
+			<staticText>
+				<reportElement x="-10" y="10" width="170" height="30" uuid="17e3355f-5e4a-443b-a17f-1204b1c86e7d"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Comic Sans MS" size="14"/>
+				</textElement>
+				<text><![CDATA[Nekoya Family Resturant]]></text>
+			</staticText>
+			<textField pattern="MMMMM dd, yyyy">
+				<reportElement x="470" y="0" width="100" height="14" uuid="b2ac464e-509c-413a-a427-028a8f5ca80e"/>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="-10" y="59" width="100" height="14" uuid="4d66f67f-4266-45c8-92f0-58bce917ef07"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="8"/>
+				</textElement>
+				<text><![CDATA[Tel : 0112 568 4747]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="-10" y="40" width="151" height="19" uuid="3822a094-fd2e-4eae-a01b-79ca4380ef17"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="8"/>
+				</textElement>
+				<text><![CDATA[No: 218/A Galle Rd, Wadduwa]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="45">
+			<staticText>
+				<reportElement x="150" y="7" width="260" height="30" uuid="28e15959-c544-4a1e-b598-bc52149ab464"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Georgia" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Employee Information Report]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="-20" y="41" width="80" height="18" uuid="6a03d843-1a21-4dd6-8d82-3cfb1b698c1b">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="37eb7a48-efe0-46e8-a6f7-ffeaca5ec99e"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<text><![CDATA[Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="60" y="41" width="72" height="20" uuid="5fe1f477-91df-4725-8dbe-62539ddeaec4">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="6d66a863-28c1-4a87-a058-dffac0319b2a"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<text><![CDATA[NIC]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="132" y="41" width="78" height="20" uuid="418296f4-e65f-4a03-9cc3-3a57bac15cf5">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b0804dd7-6b7e-473c-a921-14b276aecb02"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<text><![CDATA[Mobile]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="210" y="41" width="100" height="20" uuid="640bf93a-8ac2-4818-b14f-3d3b1a0546ad">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="00f828aa-d3f9-49dd-808e-d250bdb79ebf"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<text><![CDATA[Address]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="310" y="41" width="68" height="20" uuid="74c17e45-fd26-4e35-a96b-767c7bcba714">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="fac3a2c4-1091-4e95-9c08-c028527b1821"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<text><![CDATA[Gender]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="378" y="41" width="62" height="18" uuid="72dff207-a43e-4809-b805-96ca225ce3e7">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="72efb3b4-8146-4855-b89f-cdf9b4ad999a"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<text><![CDATA[Job Roll]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="440" y="41" width="60" height="18" uuid="89385b8f-a376-4fc0-bc55-1c66f19865a8">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="86498485-5056-44df-be78-ac9127af02c8"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<text><![CDATA[Basic salary]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="500" y="41" width="74" height="20" uuid="4c6816c2-4d9a-4901-ab7a-9ff188a26654">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="854c20df-9ffd-487b-901a-83decde23546"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<text><![CDATA[Allowance]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="-20" y="0" width="80" height="14" uuid="856f680f-e2d5-461e-8fe5-5f5713b5b2ac">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="37eb7a48-efe0-46e8-a6f7-ffeaca5ec99e"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_0}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="60" y="0" width="72" height="14" uuid="50ec0471-a4be-4c01-bb24-2f1ffe85684e">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="6d66a863-28c1-4a87-a058-dffac0319b2a"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_1}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="130" y="0" width="80" height="14" uuid="c43fc58d-68f6-43c3-8aad-405203141c0c">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b0804dd7-6b7e-473c-a921-14b276aecb02"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_2}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="210" y="0" width="100" height="14" uuid="18a38dfc-a053-480f-9420-4ab3e5f5c787">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="00f828aa-d3f9-49dd-808e-d250bdb79ebf"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_3}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="310" y="0" width="68" height="14" uuid="3d9b0de9-1b6a-4fbe-b8c7-99a75a23a813">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="fac3a2c4-1091-4e95-9c08-c028527b1821"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_4}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="379" y="0" width="60" height="14" uuid="8e14d6af-690a-4bd7-b6b1-22b826935b21">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="72efb3b4-8146-4855-b89f-cdf9b4ad999a"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_5}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="438" y="0" width="62" height="14" uuid="977ec9bc-c6f5-4188-bad7-67eea2cb1249">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="86498485-5056-44df-be78-ac9127af02c8"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_6}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="500" y="0" width="74" height="14" uuid="6ebd1920-01c8-4999-a876-072546766e8c">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="854c20df-9ffd-487b-901a-83decde23546"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="7"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_7}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>
